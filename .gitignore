@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Compiled C++ / Metal / CUDA artifacts
+renderer/cpu/occlusion
+renderer/metal/ombre
+renderer/metal/*.air
+renderer/metal/*.metallib
+renderer/cuda/shadows
+renderer/cuda/long
+*.o
+*.so
+*.dylib
+*.exe
+
+# Local outputs & temporary renders
+outputs/
+out/
+_site/
+*.zip
+
+# OS & editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

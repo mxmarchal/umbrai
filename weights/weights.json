@@ -1,0 +1,258 @@
+{
+  "cleaner": {
+    "filename": "clean.onnx",
+    "sha256": "a4eaa451354af70cdb7da97ce9fa4a12b1e5481a977f0c46ebcf0eccd139f662",
+    "source": "u21-clean1/zoom/key.onnx"
+  },
+  "compact": {
+    "export": "u22-store_mobile",
+    "filename": "compact.onnx",
+    "info": {
+      "bytes": 747716,
+      "camera": true,
+      "camera_prior": [
+        0.08216470588235295,
+        0.1745411764705882,
+        0.18894117647058825,
+        0.18894117647058825,
+        0.08334117647058822,
+        0.05694117647058825,
+        0.05694117647058825,
+        0.06294117647058825,
+        0.10524705882352939
+      ],
+      "contact": "predicted",
+      "format": "umbrai.layers.v1",
+      "height": true,
+      "layers": [
+        "direct",
+        "ambient",
+        "near",
+        "tight",
+        "skin"
+      ],
+      "name": "mobile",
+      "original": "74dc3cae54d97cb4f256e019f84e84cedab55113d1e4d0a683726e2e01da09ab",
+      "parameters": 343264,
+      "revision": "06bbae2904bc94f7a991df6ac8f9338512b72949",
+      "sha256": "e158629ec9513f3f472062b4f481043e56b5a8c817e3ad27b60bb7710d9bc8c5",
+      "shared_sky": true,
+      "side": 128,
+      "skin": "floor",
+      "sky": true,
+      "spread": [
+        "angle_degrees",
+        "relative_height"
+      ],
+      "storage": "fp16"
+    },
+    "relight": {
+      "boundary": {
+        "/net/Mul_output_0": [
+          1,
+          1
+        ],
+        "/net/Reshape_output_0": [
+          1,
+          9,
+          10
+        ],
+        "/net/enc1/enc1.2/Mul_output_0": [
+          1,
+          8,
+          64,
+          64
+        ],
+        "/net/enc2/enc2.1/enc2.1.2/Mul_output_0": [
+          1,
+          16,
+          32,
+          32
+        ],
+        "/net/enc3/enc3.1/Mul_output_0": [
+          1,
+          24,
+          16,
+          16
+        ],
+        "/net/enc4/enc4.1/Mul_output_0": [
+          1,
+          40,
+          8,
+          8
+        ],
+        "/net/enc5/enc5.1/Mul_output_0": [
+          1,
+          48,
+          4,
+          4
+        ]
+      },
+      "feature_bytes": 234860,
+      "lamp": {
+        "bytes": 375897,
+        "sha256": "9a5a6a18138bacffdea885cecd9c9aea64da82fa346f7463e68840ffbeb3325d"
+      },
+      "photo": {
+        "bytes": 395052,
+        "sha256": "476d9452a6c92f1783dab56715e84efaedd7db8c3eccfdfb870cba6ab67026df"
+      },
+      "photo_bytes": 497064,
+      "side": 128,
+      "source": "e158629ec9513f3f472062b4f481043e56b5a8c817e3ad27b60bb7710d9bc8c5",
+      "storage": "fp16"
+    },
+    "sha256": "e158629ec9513f3f472062b4f481043e56b5a8c817e3ad27b60bb7710d9bc8c5",
+    "source": "u22-pocket/ease",
+    "spec": {
+      "id": "mobile",
+      "path": "u22-pocket/ease",
+      "posterior": true,
+      "transfer22": {
+        "amount": 1,
+        "peer": "u22-pocket/select",
+        "region": "image"
+      }
+    }
+  },
+  "format": "umbrai.package.2.2",
+  "keyer": {
+    "filename": "key.onnx",
+    "sha256": "d66adccc765e15c22735319d1b9cab1c4484ab0d99242cb7617c74273a145551",
+    "source": "key03/focus/key.onnx"
+  },
+  "primary": {
+    "export": "u22-store_primary",
+    "filename": "shadow.onnx",
+    "info": {
+      "bytes": 2719205,
+      "camera": true,
+      "camera_prior": [
+        0.08216470588235295,
+        0.1745411764705882,
+        0.18894117647058825,
+        0.18894117647058825,
+        0.08334117647058822,
+        0.05694117647058825,
+        0.05694117647058825,
+        0.06294117647058825,
+        0.10524705882352939
+      ],
+      "contact": "predicted",
+      "format": "umbrai.layers.v1",
+      "height": true,
+      "layers": [
+        "direct",
+        "ambient",
+        "near",
+        "tight",
+        "skin"
+      ],
+      "name": "primary",
+      "original": "ff19c1e3b05a2917b0418df4072815d658b43a481e48b9257818684c906b9521",
+      "parameters": 1268055,
+      "revision": "06bbae2904bc94f7a991df6ac8f9338512b72949",
+      "sha256": "99af0d70f323f3252f002da7e988e1420cd6e4e4adeec3736d395406e0dcfe2a",
+      "shared_sky": true,
+      "side": 256,
+      "skin": "floor",
+      "sky": true,
+      "spread": [
+        "angle_degrees",
+        "relative_height"
+      ],
+      "storage": "fp16"
+    },
+    "relight": {
+      "boundary": {
+        "/net/Mul_output_0": [
+          1,
+          1
+        ],
+        "/net/Reshape_output_0": [
+          1,
+          9,
+          10
+        ],
+        "/net/enc1/enc1.2/Mul_output_0": [
+          1,
+          16,
+          128,
+          128
+        ],
+        "/net/enc2/enc2.1/enc2.1.2/Mul_output_0": [
+          1,
+          32,
+          64,
+          64
+        ],
+        "/net/enc3/enc3.1/Mul_output_0": [
+          1,
+          48,
+          32,
+          32
+        ],
+        "/net/enc4/enc4.1/Mul_output_0": [
+          1,
+          80,
+          16,
+          16
+        ],
+        "/net/enc5/enc5.1/Mul_output_0": [
+          1,
+          96,
+          8,
+          8
+        ],
+        "/net/volumes/Clip_3_output_0": [
+          1,
+          32,
+          2
+        ],
+        "/net/volumes/Concat_7_output_0": [
+          1,
+          32,
+          3,
+          3
+        ],
+        "/net/volumes/Concat_output_0": [
+          1,
+          3
+        ],
+        "/net/volumes/Mul_21_output_0": [
+          1,
+          32
+        ],
+        "/net/volumes/Sigmoid_output_0": [
+          1,
+          32
+        ]
+      },
+      "feature_bytes": 1878008,
+      "lamp": {
+        "bytes": 1344912,
+        "sha256": "61c2a25bf65a65164a1af515ec7d19a803018f3f7a36919033b180ed11c425c6"
+      },
+      "photo": {
+        "bytes": 1427492,
+        "sha256": "e5778de1ea74f817156975f5f85cd8fbd8051474e244ac1164229235e3f1b0fb"
+      },
+      "photo_bytes": 2926644,
+      "side": 256,
+      "source": "99af0d70f323f3252f002da7e988e1420cd6e4e4adeec3736d395406e0dcfe2a",
+      "storage": "fp16"
+    },
+    "sha256": "99af0d70f323f3252f002da7e988e1420cd6e4e4adeec3736d395406e0dcfe2a",
+    "source": "u22-stretch/plain/last.pt",
+    "spec": {
+      "id": "primary",
+      "path": "u22-stretch/plain/last.pt",
+      "posterior": true,
+      "transfer22": {
+        "amount": 0.65,
+        "peer": "u22-stretchB/keep/last.pt",
+        "region": "image"
+      }
+    }
+  }
+}

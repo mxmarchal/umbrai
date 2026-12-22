@@ -1,0 +1,208 @@
+{
+  "B071PDYKYB.webp": {
+    "author": "Amazon.com",
+    "code": "B071PDYKYB",
+    "collection": "Amazon Berkeley Objects",
+    "label": "Chair",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "6d61bcc28de81b414af8f5f6b0cb9bef5e9239de20fad91cbcd9b3cf06c50188",
+    "source": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/64/647b7112.jpg",
+    "transform": "Resized, cropped onto white background, encoded as lossless WebP."
+  },
+  "B075X1T4ZS.webp": {
+    "author": "Amazon.com",
+    "code": "B075X1T4ZS",
+    "collection": "Amazon Berkeley Objects",
+    "label": "Table lamp",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "5bab6e464b4fe31d3790d570f3da726cbc7fd1456054cdc8b77ef55706e5cae8",
+    "source": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/99/990d39f3.jpg",
+    "transform": "Resized, cropped onto white background, encoded as lossless WebP."
+  },
+  "B075ZBW1RR.webp": {
+    "author": "Amazon.com",
+    "code": "B075ZBW1RR",
+    "collection": "Amazon Berkeley Objects",
+    "label": "Bookcase",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "4e5c3830fc0da2c82f93442da6cfb130d1dcdc4ce7982563561de9609cdd5553",
+    "source": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d5/d581c685.jpg",
+    "transform": "Resized, cropped onto white background, encoded as lossless WebP."
+  },
+  "B078JGHZT3.webp": {
+    "author": "Amazon.com",
+    "code": "B078JGHZT3",
+    "collection": "Amazon Berkeley Objects",
+    "label": "Vase",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "0bd27083e3d81ef17cfbce0ec7a02714fc80273aab4d106dc147c67ce7bcd954",
+    "source": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/11/1126ac72.jpg",
+    "transform": "Resized, cropped onto white background, encoded as lossless WebP."
+  },
+  "B07B7BRXCK.webp": {
+    "author": "Amazon.com",
+    "code": "B07B7BRXCK",
+    "collection": "Amazon Berkeley Objects",
+    "label": "Stool",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "15eece8a6b8a2d2115422930237c80210b4250ac4580d23bfef8676f632f19f0",
+    "source": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e5/e582c142.jpg",
+    "transform": "Resized, cropped onto white background, encoded as lossless WebP."
+  },
+  "B07B7DPKRJ.webp": {
+    "author": "Amazon.com",
+    "code": "B07B7DPKRJ",
+    "collection": "Amazon Berkeley Objects",
+    "label": "Console table",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "d76b13618035558f37a80cb320aa5d0b1eff171b18fd5bf635888ca7716a754c",
+    "source": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/cc/ccda011e.jpg",
+    "transform": "Resized, cropped onto white background, encoded as lossless WebP."
+  },
+  "B07QD6V1VT.webp": {
+    "author": "Amazon.com",
+    "code": "B07QD6V1VT",
+    "collection": "Amazon Berkeley Objects",
+    "label": "Desk",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "46a1036b8e0e25483dde7c68f793f19876b34eacbb502969a6b7bcb13910e877",
+    "source": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/33/33fd2709.jpg",
+    "transform": "Resized, cropped onto white background, encoded as lossless WebP."
+  },
+  "B08G1YWN8L.webp": {
+    "author": "Amazon.com",
+    "code": "B08G1YWN8L",
+    "collection": "Amazon Berkeley Objects",
+    "label": "Armchair",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "32c50ef85b08b976068a258a1f6fa8e27cd72c6baf03108fd3506c6f07bb2a54",
+    "source": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/84/84759d2f.jpg",
+    "transform": "Resized, cropped onto white background, encoded as lossless WebP."
+  },
+  "bun.png": {
+    "author": "UmbrAI",
+    "camera": 33,
+    "code": "bun",
+    "collection": "UmbrAI Cycles",
+    "engine": "Blender Cycles 4.5.3 LTS",
+    "label": "Bread roll",
+    "lens": 0.265,
+    "sha256": "cdb68ec5b8ff3fb27cc688d2bd057cba5df421c5fa320089ffedac5ae945e3a1"
+  },
+  "glaze.png": {
+    "author": "UmbrAI",
+    "camera": 33,
+    "code": "glaze",
+    "collection": "UmbrAI Cycles",
+    "engine": "Blender Cycles 4.5.3 LTS",
+    "label": "Glazed donut",
+    "lens": 0.265,
+    "sha256": "9a4076ebf50ddae4e5e0072b6f29d71f905ceb4c8e0214960ad8e8a59db02656"
+  },
+  "loop.png": {
+    "author": "UmbrAI",
+    "camera": 33,
+    "code": "loop",
+    "collection": "UmbrAI Cycles",
+    "engine": "Blender Cycles 4.5.3 LTS",
+    "label": "Loops",
+    "lens": 0.265,
+    "sha256": "0488fd3761c1a0bd5f0e1918dd0d2ee8850129a7712b72d11f7fdbce66ad0d74"
+  },
+  "mango.png": {
+    "author": "UmbrAI",
+    "code": "mango",
+    "collection": "Project photo",
+    "label": "Mango"
+  },
+  "mug.png": {
+    "author": "UmbrAI",
+    "camera": 33,
+    "code": "mug",
+    "collection": "UmbrAI Cycles",
+    "engine": "Blender Cycles 4.5.3 LTS",
+    "label": "Mug",
+    "lens": 0.265,
+    "sha256": "bbb20549bf14c0788126cca6578d5529ad228a62f2cf39b020709dbd8ddd6882"
+  },
+  "pear.png": {
+    "author": "UmbrAI",
+    "camera": 33,
+    "code": "pear",
+    "collection": "UmbrAI Cycles",
+    "engine": "Blender Cycles 4.5.3 LTS",
+    "label": "Pear",
+    "lens": 0.265,
+    "sha256": "be7ec6ac4befab5e4c88593cca26e4a968263c2d34cd245e93dd7ea1b0f0761a"
+  },
+  "petal.png": {
+    "author": "UmbrAI",
+    "camera": 33,
+    "code": "petal",
+    "collection": "UmbrAI Cycles",
+    "engine": "Blender Cycles 4.5.3 LTS",
+    "label": "Lobed bowl",
+    "lens": 0.265,
+    "sha256": "0fb6639f6df65a032c90f80df6f4ff72002b3b4b4d13fcc7b9ab45a3760e2752"
+  },
+  "sconce.png": {
+    "author": "UmbrAI",
+    "camera": 33,
+    "code": "sconce",
+    "collection": "UmbrAI Cycles",
+    "engine": "Blender Cycles 4.5.3 LTS",
+    "label": "Arc lamp",
+    "lens": 0.265,
+    "sha256": "eb73d7bd9d7a40902d2c45223dfa6e4ca372b89e9d1d77446260eca1bd1f5385"
+  },
+  "shelves.png": {
+    "author": "UmbrAI",
+    "camera": 33,
+    "code": "shelves",
+    "collection": "UmbrAI Cycles",
+    "engine": "Blender Cycles 4.5.3 LTS",
+    "label": "Open shelves",
+    "lens": 0.265,
+    "sha256": "c790e481b273e8b4077ae0c93c26638cf9c2ca92326331a17619d79ea9bb2a57"
+  },
+  "spindle.png": {
+    "author": "UmbrAI",
+    "camera": 33,
+    "code": "spindle",
+    "collection": "UmbrAI Cycles",
+    "engine": "Blender Cycles 4.5.3 LTS",
+    "label": "Spindle chair",
+    "lens": 0.265,
+    "sha256": "a01ec42397ed2a2f5ee9e7a219bdc15f17c114b5580cb4e67b8c3d85245d0dee"
+  },
+  "squash.png": {
+    "author": "UmbrAI",
+    "camera": 33,
+    "code": "squash",
+    "collection": "UmbrAI Cycles",
+    "engine": "Blender Cycles 4.5.3 LTS",
+    "label": "Squash",
+    "lens": 0.265,
+    "sha256": "311143c63f0c61470c213a66a8c4a5a7d52af732b363c7c51a8b72fa51305de5"
+  },
+  "teapot.png": {
+    "author": "UmbrAI",
+    "camera": 33,
+    "code": "teapot",
+    "collection": "UmbrAI Cycles",
+    "engine": "Blender Cycles 4.5.3 LTS",
+    "label": "Teapot",
+    "lens": 0.265,
+    "sha256": "fb300cf39ab8e226fc501d8c2e4cf26ff54f10c09a5abe98e1e44ad8b66e8477"
+  },
+  "whisk.png": {
+    "author": "UmbrAI",
+    "camera": 33,
+    "code": "whisk",
+    "collection": "UmbrAI Cycles",
+    "engine": "Blender Cycles 4.5.3 LTS",
+    "label": "Whisk",
+    "lens": 0.265,
+    "sha256": "87f4479798f3dedb83b3c3187ae83b1ce8d7fba4241b99f3c6ce0c4e8af98a3f"
+  }
+}

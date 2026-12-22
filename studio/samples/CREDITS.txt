@@ -1,0 +1,19 @@
+UmbrAI 2.2 — Bundled Sample Image Credits
+=========================================
+
+1. Project Photograph (1 image)
+   - mango.png: Original photograph by UmbrAI.
+
+2. UmbrAI Original Procedural Shapes (12 images)
+   - bun.png, glaze.png, loop.png, mug.png, pear.png, petal.png,
+     sconce.png, shelves.png, spindle.png, squash.png, teapot.png, whisk.png
+   - Modeled procedurally for UmbrAI 2.2 and rendered in Blender Cycles 4.5.3 LTS.
+
+3. Amazon Berkeley Objects (8 images)
+   - B071PDYKYB.webp, B075X1T4ZS.webp, B075ZBW1RR.webp, B078JGHZT3.webp,
+     B07B7BRXCK.webp, B07B7DPKRJ.webp, B07QD6V1VT.webp, B08G1YWN8L.webp
+   - Copyright (c) Amazon.com
+   - Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0):
+     https://creativecommons.org/licenses/by/4.0/
+   - Modifications: resized, cropped onto white background, lossless WebP.
+   - See credits.json and NOTICE.md for exact per-image source URLs and SHA-256 hashes.

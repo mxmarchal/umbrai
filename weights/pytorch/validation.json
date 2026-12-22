@@ -1,0 +1,84 @@
+{
+  "mobile": {
+    "bytes": 1435387,
+    "derived": 2,
+    "derived_max": 4.76837158203125e-07,
+    "direct": 14,
+    "direct_max": 0.0,
+    "folded_max": 2.384185791015625e-07,
+    "folded_pairs": 30,
+    "packed_bytes": 747716,
+    "packed_sha256": "e158629ec9513f3f472062b4f481043e56b5a8c817e3ad27b60bb7710d9bc8c5",
+    "parameters": 343264,
+    "regions": {
+      "contact": {
+        "changed": 0,
+        "parameters": 29356
+      },
+      "image": {
+        "changed": 115024,
+        "parameters": 115024
+      },
+      "lamp": {
+        "changed": 0,
+        "parameters": 168713
+      },
+      "shape": {
+        "changed": 0,
+        "parameters": 30171
+      }
+    },
+    "sha256": "b30f4664ee90d8b3a9b9eee49f1c5a334cb9af34d42f8c4aa6dd6ca45c551fe4",
+    "sources": [
+      "u22-pocket/ease/best.pt",
+      "u22-pocket/select/best.pt"
+    ],
+    "step": 10000,
+    "transfer": {
+      "amount": 1,
+      "peer": "u22-pocket/select",
+      "region": "image"
+    }
+  },
+  "primary": {
+    "bytes": 5161615,
+    "derived": 2,
+    "derived_max": 4.76837158203125e-07,
+    "direct": 60,
+    "direct_max": 0.0,
+    "folded_max": 2.384185791015625e-07,
+    "folded_pairs": 30,
+    "packed_bytes": 2719205,
+    "packed_sha256": "99af0d70f323f3252f002da7e988e1420cd6e4e4adeec3736d395406e0dcfe2a",
+    "parameters": 1268055,
+    "regions": {
+      "contact": {
+        "changed": 0,
+        "parameters": 66164
+      },
+      "image": {
+        "changed": 456992,
+        "parameters": 456992
+      },
+      "lamp": {
+        "changed": 0,
+        "parameters": 598417
+      },
+      "shape": {
+        "changed": 0,
+        "parameters": 146482
+      }
+    },
+    "sha256": "7617691e943ef55411e722da6627ef908fc93a518c5334e1ce326d20c837e7b5",
+    "sources": [
+      "u22-stretch/plain/last.pt",
+      "u22-stretchB/keep/last.pt"
+    ],
+    "step": 48000,
+    "transfer": {
+      "amount": 0.65,
+      "peer": "u22-stretchB/keep/last.pt",
+      "region": "image"
+    }
+  }
+}

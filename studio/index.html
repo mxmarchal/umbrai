@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob: data:; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; script-src 'self' https://cdn.jsdelivr.net blob: 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; base-uri 'self'; form-action 'none'">
+<title>UmbrAI 2.2 · Shadow Studio</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 38 34'%3E%3Cellipse cx='24' cy='28' rx='13.1' ry='3.9' fill='%2323231f'/%3E%3Ccircle cx='14.5' cy='14' r='12.5' fill='%23ff602a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<symbol id="upload" viewBox="0 0 24 24"><path d="M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3M12 16V3m-5 5 5-5 5 5"/></symbol>
+<symbol id="download" viewBox="0 0 24 24"><path d="M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3M12 3v12m-5-5 5 5 5-5"/></symbol>
+<symbol id="split" viewBox="0 0 24 24"><path d="M9 5H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h4m6 0h4a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-4M12 2v20M15 9h3m-3 3h3m-3 3h3"/></symbol>
+<symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></symbol>
+<symbol id="tone" viewBox="0 0 24 24"><path d="M3 6h4m4 0h10M3 12h11m4 0h3M3 18h4m4 0h10"/><circle cx="9" cy="6" r="2"/><circle cx="16" cy="12" r="2"/><circle cx="9" cy="18" r="2"/></symbol>
+<symbol id="control" viewBox="0 0 24 24"><path d="M9 3h6M10 3v7L4 20h16l-6-10V3M8 14h8"/></symbol>
+<symbol id="left" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></symbol>
+<symbol id="right" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="reset" viewBox="0 0 24 24"><path d="M4 4v6h6M4 10a8 8 0 1 1 1 7"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+<symbol id="minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+<symbol id="help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 4 3c-1 .4-1 1-1 2m0 2.5v.2"/></symbol>
+<symbol id="photo" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m4 18 4-5 3 3 5-6 5 6"/><circle cx="9" cy="9" r="1.4"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5 11-11"/></symbol>
+<symbol id="resize" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5"/></symbol>
+</defs>
+</svg>
+<header>
+  <div class="brand">
+    <svg viewBox="0 0 38 34" aria-hidden="true" class="wordmark">
+      <ellipse cx="24" cy="28" rx="13.1" ry="3.9" fill="#23231f"/>
+      <circle cx="14.5" cy="14" r="12.5" fill="#ff602a"/>
+    </svg>
+    <span>UmbrAI</span>
+  </div>
+  <span class="version">Studio 2.2</span>
+  <div class="fill"></div>
+  <div class="local" title="All inference runs locally in your browser via WebAssembly — images never leave your device"><i></i>In-browser CPU</div>
+  <a href="https://github.com/mxmarchal/umbrai" target="_blank" rel="noopener" class="action outline" style="text-decoration:none"><span>GitHub</span></a>
+  <button id="guide" class="icon-only" aria-label="Guide and credits" title="Guide and credits"><svg><use href="#help"/></svg></button>
+  <button id="import" class="action outline" aria-label="Upload a photo"><svg><use href="#upload"/></svg><span>Upload</span></button>
+  <button id="export" class="action solid" disabled><svg><use href="#download"/></svg><span>Export</span></button>
+</header>
+<main>
+<section class="workspace" aria-label="Photo and shadow preview">
+  <div class="topline">
+    <div class="tabs layers" id="layers" role="group" aria-label="Displayed layer">
+      <button data-layer="combined" aria-pressed="true">Composite</button>
+      <button data-layer="shadow" aria-pressed="false">Shadow</button>
+      <button data-layer="product" aria-pressed="false">Product</button>
+      <label class="select-holder" title="Inspect a raw model output map">
+        <span id="inspect-name">Maps</span><svg><use href="#down"/></svg>
+        <select id="inspect" aria-label="Inspect model map">
+          <option value="" disabled selected>Inspect a map</option>
+          <option value="direct">Direct cast</option>
+          <option value="near">Diffuse contact</option>
+          <option value="tight">Tight contact</option>
+          <option value="ambient">Ambient occlusion</option>
+          <option value="skin">Inner mask</option>
+          <option value="mask">Foreground mask</option>
+        </select>
+      </label>
+    </div>
+    <div class="compare">
+      <button class="action" id="compare" aria-label="Compare outputs" aria-pressed="false" title="Compare (C)"><svg><use href="#split"/></svg><span>Compare</span></button>
+      <label class="choose-compare" title="Choose comparison baseline"><svg><use href="#down"/></svg>
+        <select id="against" aria-label="Compare against">
+          <option value="before">Product only</option>
+          <option value="compact">Compact 2.2</option>
+          <option value="primary">Precision 2.2</option>
+        </select>
+      </label>
+    </div>
+  </div>
+  <div id="stage" class="stage white" aria-label="Shadow preview" tabindex="0">
+    <div id="surface">
+      <div id="photo-frame" hidden></div>
+      <canvas id="primary" aria-label="Active model output"></canvas>
+      <canvas id="alternate" aria-label="Comparison output" hidden></canvas>
+    </div>
+    <div class="model-tag" id="tag-old" hidden></div>
+    <div class="model-tag" id="tag-new" hidden></div>
+    <button id="larger" class="floating" hidden title="The shadow crosses the image edge. Add canvas padding around the photo."><svg><use href="#resize"/></svg>Expand canvas</button>
+    <div id="handle" role="slider" aria-label="Comparison split slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" hidden>
+      <span><svg><use href="#left"/></svg><svg><use href="#right"/></svg></span>
+    </div>
+    <div class="floating swatches" role="group" aria-label="Preview background">
+      <button data-bg="white" title="White" aria-label="White background" aria-pressed="true"></button>
+      <button data-bg="grid" title="Transparent" aria-label="Checkerboard background" aria-pressed="false"></button>
+      <button data-bg="sand" title="Sand" aria-label="Sand background" aria-pressed="false"></button>
+      <button data-bg="sage" title="Sage" aria-label="Sage background" aria-pressed="false"></button>
+      <button data-bg="dark" title="Charcoal" aria-label="Dark background" aria-pressed="false"></button>
+      <label title="Custom background color" class="custom"><input type="color" id="color" value="#e4ccbc" aria-label="Custom background color"></label>
+    </div>
+    <div class="floating zoom">
+      <button class="icon-only" id="zoom-out" aria-label="Zoom out"><svg><use href="#minus"/></svg></button>
+      <button class="zoom-value" id="zoom-value" title="Reset zoom">100%</button>
+      <button class="icon-only" id="zoom-in" aria-label="Zoom in"><svg><use href="#plus"/></svg></button>
+      <button class="icon-only" id="fit" title="Fit to view" aria-label="Fit to view"><svg><use href="#resize"/></svg></button>
+    </div>
+    <div id="initial" role="status"><div class="spinner"></div><p>Loading ONNX model in browser…</p></div>
+    <div id="drop" hidden><svg><use href="#photo"/></svg>Drop your product photo here</div>
+  </div>
+  <div class="under">
+    <div><strong id="name">Mango</strong><span id="size"></span></div>
+    <button id="mask-button" title="Edit foreground cutout"><span id="matte">Cutout</span><svg><use href="#down"/></svg></button>
+    <div class="fill"></div>
+    <span id="speed" title="In-browser preview inference time"></span>
+  </div>
+  <div class="film">
+    <button id="film-back" class="icon-only" aria-label="Previous samples"><svg><use href="#left"/></svg></button>
+    <div id="pictures" role="group" aria-label="Sample products"></div>
+    <button id="film-next" class="icon-only" aria-label="Next samples"><svg><use href="#right"/></svg></button>
+  </div>
+</section>
+
+<aside aria-label="Controls">
+<div class="controls-header">
+  <div class="tabs tools" role="group" aria-label="Control panels">
+    <button data-tab="light" aria-pressed="true"><svg><use href="#sun"/></svg>Light</button>
+    <button data-tab="layers-panel" aria-pressed="false"><svg><use href="#tone"/></svg>Finish</button>
+    <button data-tab="lab" aria-pressed="false"><svg><use href="#control"/></svg>Lab</button>
+  </div>
+  <button id="reset-button" class="icon-only" title="Reset all controls" aria-label="Reset all controls"><svg><use href="#reset"/></svg></button>
+</div>
+<div id="panels">
+<section id="light">
+  <h2>Light Position</h2>
+  <div class="map" id="map">
+    <svg viewBox="0 0 240 240" id="dial" role="img" aria-label="Drag the orange handle to adjust light direction and elevation">
+      <circle cx="120" cy="120" r="96" fill="#faf9f6" stroke="#d4d2cb"/>
+      <g fill="none" stroke="#e1dfda" stroke-dasharray="2 4">
+        <circle cx="120" cy="120" r="64"/><circle cx="120" cy="120" r="32"/>
+        <path d="M24 120h192M120 24v192"/>
+      </g>
+      <g id="ticks" stroke="#bbb9b2" stroke-width="1.2"></g>
+      <g class="compass" text-anchor="middle"><text x="120" y="13">90°</text><text x="120" y="235">270°</text><text x="229" y="124">0°</text><text x="11" y="124">180°</text></g>
+      <g id="pointer">
+        <ellipse id="ellipse" cy="120" cx="97" rx="35" ry="12" fill="#32322f" opacity=".14"/>
+        <line id="bearing" x1="120" y1="120" x2="180" y2="120" stroke="#ff602a" stroke-width="1.5"/>
+        <circle cx="120" cy="120" r="11" fill="#292925"/>
+        <circle id="sunring" cx="180" cy="120" r="19" fill="#ff602a" opacity=".16"/>
+        <circle id="dot" cx="180" cy="120" r="12.5" fill="#ff602a" stroke="white" stroke-width="2.5"/>
+      </g>
+    </svg>
+  </div>
+  <div id="angles" class="ranges"></div>
+  <div class="divider"></div>
+  <div id="diffusion" class="ranges"></div>
+  <div class="divider"></div>
+  <h2>Presets</h2>
+  <div id="presets" class="presets">
+    <button data-style="studio" aria-pressed="true"><i></i>Studio</button>
+    <button data-style="close" aria-pressed="false"><i></i>Contact</button>
+    <button data-style="side" aria-pressed="false"><i></i>Side</button>
+    <button data-style="linear" aria-pressed="false"><i></i>Natural</button>
+  </div>
+</section>
+<section id="layers-panel" hidden>
+  <h2>Shadow Balance</h2>
+  <p id="weights-note">The full shadow layer extends beneath the product for clean recomposition.</p>
+  <div id="strengths" class="ranges"></div>
+  <div class="divider"></div>
+  <h2>Product Grounding</h2>
+  <div id="surface-controls"><div id="surface-ranges" class="ranges"></div></div>
+  <p id="inner-note">At 0%, inner grounding leaves product colors completely untouched.</p>
+  <div class="divider"></div>
+  <h2>Canvas</h2>
+  <label class="option">Extra padding<select id="padding"><option value="0">None</option><option value="0.15">15%</option><option value="0.3">30%</option><option value="0.5">50%</option><option value="0.75">75%</option><option value="1">100%</option></select></label>
+  <label class="option">Extend shadows out of frame<input type="checkbox" role="switch" id="relay" checked></label>
+  <label class="option">Preserve original photo bounds<input type="checkbox" role="switch" id="preserve" checked></label>
+  <p id="continuation"></p>
+</section>
+<section id="lab" hidden>
+  <h2>Model &amp; Framing</h2>
+  <label class="option" id="model-box">Model<select id="network"><option value="primary">Precision 2.2</option><option value="compact">Compact 2.2</option></select></label>
+  <label class="option">Framing<select id="framing"><option value="mix">3 weighted crops</option><option value="anchored">3 product-anchored crops</option><option value="standard">2 standard crops</option><option value="cascade">3 full crops</option><option value="wide31">2 tight crops</option></select></label>
+  <p id="network-note"></p>
+  <div class="divider"></div>
+  <h2>Camera &amp; Geometry</h2>
+  <label class="option">Automatic camera angle<input type="checkbox" role="switch" id="auto-camera" checked></label>
+  <div id="manual-camera" class="ranges" hidden></div>
+  <label class="option">Automatic relative height<input type="checkbox" role="switch" id="auto-height" checked></label>
+  <div id="manual-height" class="ranges" hidden></div>
+  <p id="camera-note"></p>
+  <div class="divider"></div>
+  <div id="advanced" class="ranges"></div>
+  <p>0% simulates a distant light source. Increasing proximity enlarges the cast shadow.</p>
+  <div class="divider"></div>
+  <h2>Recipe JSON</h2>
+  <div class="buttons">
+    <button class="action outline" id="load-settings">Load</button>
+    <button class="action outline" id="save-settings">Save</button>
+  </div>
+</section>
+</div>
+</aside>
+</main>
+<dialog id="modal" aria-labelledby="title">
+  <div class="dialog-top"><h1 id="title"></h1><button class="icon-only" id="cancel" aria-label="Close"><svg><use href="#close"/></svg></button></div>
+  <section id="exports" hidden>
+    <p id="export-size"></p>
+    <button data-save="shadow" class="file main-file"><svg><use href="#download"/></svg><span>Transparent shadow<small>PNG · standalone shadow layer to place under the product</small></span></button>
+    <button data-save="bundle" class="file"><svg><use href="#download"/></svg><span>Layer pack<small>ZIP · product, shadow, composite, and recipe.json</small></span></button>
+    <button data-save="combined" class="file"><svg><use href="#download"/></svg><span>Composite<small>PNG · product over shadow on transparent background</small></span></button>
+    <button data-save="product" class="file"><svg><use href="#download"/></svg><span>Product cutout<small>PNG · clean foreground with selected inner grounding</small></span></button>
+    <button id="save-layer" data-save="direct" class="file"><svg><use href="#download"/></svg><span id="layer-title"></span></button>
+    <p>The preview background color and split view are never baked into exports.</p>
+    <p id="license-note"></p>
+  </section>
+  <section id="cutout-panel" hidden>
+    <p id="selection-info"></p>
+    <label class="option" id="clean-box">Attempt shadow removal (experimental)<input type="checkbox" role="switch" id="clean"></label>
+    <button id="load-mask" class="file"><svg><use href="#photo"/></svg><span>Import mask<small>White object on black background, matching dimensions</small></span></button>
+    <button id="clear-mask" class="file"><svg><use href="#reset"/></svg>Clear imported mask</button>
+    <button id="save-mask" class="file"><svg><use href="#download"/></svg>Save foreground mask PNG</button>
+    <p>An imported mask takes precedence. Otherwise Studio uses the file's alpha channel or automatically keys a white background.</p>
+  </section>
+  <section id="help-panel" hidden>
+    <p>Drop any product photo on a white background or a transparent PNG cutout. Everything runs locally in your browser via ONNX Runtime WebAssembly — images never leave your device.</p>
+    <h2>Light Dial</h2>
+    <p>Drag the orange sun handle. Center places the light overhead (90°); the outer rim casts low raking shadows (5°). 0° is to the right, 90° is behind the product.</p>
+    <h2>Compare &amp; Inspect</h2>
+    <p>Press <strong>C</strong> to toggle split-screen comparison against Compact 2.2 or the raw product. Use <strong>+</strong> / <strong>−</strong> to zoom, or double-click to reset view.</p>
+    <p>If a long shadow reaches the canvas border, click <strong>Expand canvas</strong> (or add padding in Finish) to extend the shadow smoothly beyond the original frame.</p>
+    <h2>Models &amp; Credits</h2>
+    <p><strong>Precision 2.2</strong> (1.27M params, 2.72 MB) is best for general products and furniture; <strong>Compact 2.2</strong> (343K params, 0.75 MB) is faster and often preferred on fruits.</p>
+    <p>Sample assets include the UmbrAI mango photograph, 12 original procedural shapes rendered in Blender Cycles, and 8 catalog photos from Amazon Berkeley Objects (© Amazon.com, CC BY 4.0). Code is MIT; weights are CC BY 4.0.</p>
+    <button id="notices" class="action outline">Download third-party notices</button>
+  </section>
+</dialog>
+<div id="message" role="status" hidden><span></span><button class="icon-only" aria-label="Dismiss message"><svg><use href="#close"/></svg></button></div>
+<input hidden id="pick-photo" type="file" accept="image/png,image/jpeg,image/webp">
+<input hidden id="pick-mask" type="file" accept="image/png,image/jpeg,image/webp">
+<input hidden id="pick-settings" type="file" accept=".json,application/json">
+<script type="module" src="app.mjs"></script>
+</body>
+</html>
