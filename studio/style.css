@@ -13,11 +13,11 @@ body {margin:0;min-width:304px}
 [hidden],.defs{display:none!important}
 svg{display:block;pointer-events:none;flex:none}
 button svg,label svg,.file svg,#drop svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-button,select,input{font:inherit;color:inherit;accent-color:var(--active);-webkit-tap-highlight-color:transparent}
-button,select,input[type=color],input[type=range],input[type=checkbox],label.select-holder,label.choose-compare{cursor:pointer}
-button{display:inline-flex;align-items:center;justify-content:center;gap:7px;white-space:nowrap;line-height:1;border:0;background:transparent;padding:0;border-radius:8px;font-weight:550;transition:background .13s,color .13s}
-button:hover:not(:disabled){background:#eaeae5}
-button:active:not(:disabled){transform:translateY(.5px)}
+button,a.action,select,input{font:inherit;color:inherit;accent-color:var(--active);-webkit-tap-highlight-color:transparent}
+button,a.action,select,input[type=color],input[type=range],input[type=checkbox],label.select-holder,label.choose-compare{cursor:pointer}
+button,a.action{display:inline-flex;align-items:center;justify-content:center;gap:7px;white-space:nowrap;line-height:1;border:0;background:transparent;padding:0;border-radius:8px;font-weight:550;text-decoration:none;transition:background .13s,color .13s,border-color .13s}
+button:hover:not(:disabled),a.action:hover{background:#eaeae5}
+button:active:not(:disabled),a.action:active{transform:translateY(.5px)}
 :disabled{opacity:.45;cursor:default}
 :focus-visible,label:has(>select:focus-visible).select-holder,label:has(>input:focus-visible).custom{outline:2px solid var(--focus);outline-offset:3px}
 header{height:70px;padding:0 clamp(20px,2.4vw,52px);display:flex;align-items:center;gap:12px;background:white;border-bottom:1px solid var(--line)}
@@ -31,7 +31,7 @@ header{height:70px;padding:0 clamp(20px,2.4vw,52px);display:flex;align-items:cen
 #guide{margin-right:7px}
 .action{height:38px;padding:0 16px;font-size:13px;letter-spacing:-.06px;gap:9px}
 .outline{border:1px solid #d7d7d1;background:white;box-shadow:0 1px 2px #2a291607}
-.outline:hover:not(:disabled){border-color:#bdbdb6;background:#fafaf8}
+.outline:hover:not(:disabled),a.outline:hover{border-color:#bdbdb6;background:#fafaf8}
 .solid{background:var(--ink);color:white}
 .solid:hover:not(:disabled){background:#41423e}
 main{
@@ -232,7 +232,7 @@ dialog p:last-child{margin-bottom:0}
   .presets{gap:6px}
 }
 @media(max-width:445px){
-  header{padding-inline:12px;gap:7px}#import span{display:none}#import{width:36px;padding:0}
+  header{padding-inline:12px;gap:7px}#import span,#github-link span{display:none}#import,#github-link{width:36px;padding:0}
   .tabs.layers button,.tabs.layers .select-holder{padding-inline:6px;font-size:11.5px}
   .select-holder span{max-width:42px}
   .compare{padding:0}.choose-compare{width:24px}
